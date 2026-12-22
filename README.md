@@ -176,3 +176,23 @@ The original dataset contains 7,043 records. After preprocessing, 7,032 records 
 GitHub: [praptisonkusre-hub](https://github.com/praptisonkusre-hub)
 
 LinkedIn: [Prapti Sonkusre](https://www.linkedin.com/in/praptisonkusre/)
+
+## 📸 Dashboard Screenshots
+
+### 1. Dashboard Overview
+![Dashboard Overview](screenshots/dashboard_overview.jpeg)
+
+### 2. Customer Prediction
+![Customer Prediction](screenshots/customer_prediction.jpeg)
+
+### 3. Risk Segmentation
+![Risk Segmentation](screenshots/risk_segmentation.jpeg)
+
+### 4. Model Performance
+![Model Performance](screenshots/model_performance.jpeg)
+
+### 5. Retention Strategies
+![Retention Strategies](screenshots/retention_strategies.jpeg)
+
+### 6. SHAP Explainability
+![SHAP Explainability](screenshots/SHAP_Explainability.jpeg)
