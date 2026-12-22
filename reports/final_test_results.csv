@@ -1,0 +1,2 @@
+Model,Threshold,Accuracy,Precision,Recall,F1 Score,ROC-AUC,Average Precision
+Class Weight Logistic Regression,0.6,0.7630331753554502,0.5416666666666666,0.6964285714285714,0.609375,0.8266612903225807,0.5916377518745329

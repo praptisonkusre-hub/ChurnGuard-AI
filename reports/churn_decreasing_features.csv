@@ -1,0 +1,37 @@
+Feature,Coefficient,Absolute_Importance,Influence
+numerical__tenure,-1.0264259061269878,1.0264259061269878,Decreases Churn
+categorical__Contract_Two year,-0.8599079893716526,0.8599079893716526,Decreases Churn
+numerical__MonthlyCharges,-0.7017146693529944,0.7017146693529944,Decreases Churn
+categorical__InternetService_DSL,-0.5911486463736071,0.5911486463736071,Decreases Churn
+categorical__TenureGroup_13-24 Months,-0.482087630671655,0.482087630671655,Decreases Churn
+categorical__TechSupport_No internet service,-0.2507918245881554,0.2507918245881554,Decreases Churn
+categorical__StreamingMovies_No internet service,-0.2507918245881554,0.2507918245881554,Decreases Churn
+categorical__StreamingTV_No internet service,-0.2507918245881554,0.2507918245881554,Decreases Churn
+categorical__InternetService_No,-0.2507918245881554,0.2507918245881554,Decreases Churn
+categorical__OnlineSecurity_No internet service,-0.2507918245881554,0.2507918245881554,Decreases Churn
+categorical__OnlineBackup_No internet service,-0.2507918245881554,0.2507918245881554,Decreases Churn
+categorical__DeviceProtection_No internet service,-0.2507918245881554,0.2507918245881554,Decreases Churn
+categorical__TenureGroup_25-48 Months,-0.24787179252311972,0.24787179252311972,Decreases Churn
+categorical__MultipleLines_No,-0.23911792258395062,0.23911792258395062,Decreases Churn
+categorical__PaperlessBilling_No,-0.21121477128794727,0.21121477128794727,Decreases Churn
+categorical__Dependents_Yes,-0.18257105130738116,0.18257105130738116,Decreases Churn
+categorical__PaymentMethod_Bank transfer (automatic),-0.17868643364870304,0.17868643364870304,Decreases Churn
+categorical__StreamingTV_No,-0.17203879799116092,0.17203879799116092,Decreases Churn
+categorical__MonthlyChargesGroup_Low,-0.17154192613833794,0.17154192613833794,Decreases Churn
+categorical__StreamingMovies_No,-0.16162289461700313,0.16162289461700313,Decreases Churn
+categorical__PaymentMethod_Mailed check,-0.12876243246131933,0.12876243246131933,Decreases Churn
+categorical__MonthlyChargesGroup_Medium,-0.11109869643787801,0.11109869643787801,Decreases Churn
+categorical__OnlineSecurity_Yes,-0.10655098697441202,0.10655098697441202,Decreases Churn
+categorical__Partner_Yes,-0.09463110559244738,0.09463110559244738,Decreases Churn
+categorical__MonthlyChargesGroup_High,-0.09067979412049192,0.09067979412049192,Decreases Churn
+categorical__gender_Male,-0.08814895506293682,0.08814895506293682,Decreases Churn
+categorical__PhoneService_Yes,-0.0880343802234493,0.0880343802234493,Decreases Churn
+categorical__TechSupport_Yes,-0.08491288950166886,0.08491288950166886,Decreases Churn
+categorical__PaymentMethod_Credit card (automatic),-0.07924119442477774,0.07924119442477774,Decreases Churn
+categorical__MultipleLines_No phone service,-0.07294630450610852,0.07294630450610852,Decreases Churn
+categorical__PhoneService_No,-0.07294630450610852,0.07294630450610852,Decreases Churn
+categorical__gender_Female,-0.07283172966662697,0.07283172966662697,Decreases Churn
+categorical__Contract_One year,-0.06895923556565862,0.06895923556565862,Decreases Churn
+categorical__Partner_No,-0.0663495791371131,0.0663495791371131,Decreases Churn
+categorical__TenureGroup_0-12 Months,-0.05782573467678205,0.05782573467678205,Decreases Churn
+categorical__DeviceProtection_No,-0.009481387129392756,0.009481387129392756,Decreases Churn

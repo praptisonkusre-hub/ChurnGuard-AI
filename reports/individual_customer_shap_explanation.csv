@@ -1,0 +1,56 @@
+Feature,Feature_Value,SHAP_Value
+categorical__Contract_Month-to-month,1.0,0.3929634590774961
+categorical__Contract_Two year,0.0,0.27819953370357736
+categorical__MonthlyChargesGroup_Low,0.0,0.08182187330841746
+categorical__PaperlessBilling_No,0.0,0.07527546886133704
+categorical__Dependents_Yes,0.0,0.07326197647840946
+categorical__InternetService_No,0.0,0.06660967432454369
+categorical__OnlineSecurity_No internet service,0.0,0.06660967432454369
+categorical__DeviceProtection_No internet service,0.0,0.06660967432454369
+categorical__TechSupport_No internet service,0.0,0.06660967432454369
+categorical__OnlineBackup_No internet service,0.0,0.06660967432454369
+categorical__StreamingTV_No internet service,0.0,0.06660967432454369
+categorical__StreamingMovies_No internet service,0.0,0.06660967432454369
+categorical__TenureGroup_13-24 Months,0.0,0.0666088470495243
+categorical__gender_Female,0.0,0.040122268469017335
+categorical__Partner_Yes,0.0,0.032822763542966815
+numerical__TotalCharges,0.1559385924984812,0.03162566910164995
+categorical__PaymentMethod_Bank transfer (automatic),0.0,0.03157807478993032
+numerical__AverageMonthlySpending,0.04412129608274643,0.02848082662755265
+categorical__PaperlessBilling_Yes,1.0,0.023807651823551792
+categorical__PaymentMethod_Credit card (automatic),0.0,0.021691331917673137
+categorical__MonthlyChargesGroup_High,0.0,0.017730094465457487
+categorical__Dependents_No,1.0,0.015555636163312216
+categorical__Contract_One year,0.0,0.008535303278170791
+categorical__PhoneService_No,0.0,0.005524895314685531
+categorical__MultipleLines_No phone service,0.0,0.005524895314685531
+categorical__DeviceProtection_No,1.0,0.0008433092296169678
+categorical__PhoneService_Yes,1.0,-0.008511782059256135
+categorical__OnlineBackup_Yes,1.0,-0.009578559657515062
+numerical__SeniorCitizen,-0.44054573363672644,-0.012134237437971594
+categorical__TenureGroup_49-60 Months,0.0,-0.014590910042092477
+categorical__TenureGroup_0-12 Months,0.0,-0.020043428715237534
+categorical__DeviceProtection_Yes,0.0,-0.023330245440031958
+categorical__MonthlyChargesGroup_Very High,0.0,-0.030424124347445364
+categorical__gender_Male,1.0,-0.0347400108586664
+numerical__MonthlyCharges,-0.09731388373107847,-0.0399393964399772
+categorical__OnlineBackup_No,0.0,-0.0427724670072896
+categorical__Partner_No,1.0,-0.046718408242705026
+categorical__PaymentMethod_Electronic check,0.0,-0.06430908822621176
+categorical__StreamingTV_Yes,0.0,-0.0658191677806399
+categorical__MultipleLines_Yes,0.0,-0.07467411961657275
+categorical__PaymentMethod_Mailed check,1.0,-0.07511789149530307
+categorical__TechSupport_No,0.0,-0.07977332751494433
+categorical__TechSupport_Yes,1.0,-0.07990320055860295
+categorical__StreamingMovies_Yes,0.0,-0.08083897869533044
+categorical__TenureGroup_61-72 Months,0.0,-0.08325158031801624
+categorical__OnlineSecurity_No,0.0,-0.08330670542300322
+categorical__OnlineSecurity_Yes,1.0,-0.08366834727668293
+categorical__StreamingTV_No,1.0,-0.08575831279450483
+categorical__StreamingMovies_No,1.0,-0.0938951360389606
+categorical__MonthlyChargesGroup_Medium,1.0,-0.10808659645701303
+categorical__MultipleLines_No,1.0,-0.1432434808441255
+categorical__TenureGroup_25-48 Months,1.0,-0.216501566974551
+categorical__InternetService_Fiber optic,0.0,-0.23449490748340993
+numerical__tenure,0.3054694696220461,-0.27235216654874606
+categorical__InternetService_DSL,1.0,-0.35869691529222997

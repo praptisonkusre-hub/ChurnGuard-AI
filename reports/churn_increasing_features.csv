@@ -1,0 +1,20 @@
+Feature,Coefficient,Absolute_Importance,Influence
+categorical__Contract_Month-to-month,0.767886540207738,0.767886540207738,Increases Churn
+categorical__InternetService_Fiber optic,0.680959786232202,0.680959786232202,Increases Churn
+categorical__TenureGroup_61-72 Months,0.3574190090956198,0.3574190090956198,Increases Churn
+categorical__TenureGroup_49-60 Months,0.2693854640463776,0.2693854640463776,Increases Churn
+categorical__StreamingTV_Yes,0.26184993784976074,0.26184993784976074,Increases Churn
+categorical__StreamingMovies_Yes,0.2514340344755963,0.2514340344755963,Increases Churn
+categorical__PaymentMethod_Electronic check,0.22570937580523998,0.22570937580523998,Increases Churn
+categorical__MonthlyChargesGroup_Very High,0.21233973196714254,0.21233973196714254,Increases Churn
+categorical__OnlineSecurity_No,0.19636212683301055,0.19636212683301055,Increases Churn
+categorical__TechSupport_No,0.1747240293602574,0.1747240293602574,Increases Churn
+numerical__TotalCharges,0.151347123105451,0.151347123105451,Increases Churn
+categorical__MultipleLines_Yes,0.1510835423605022,0.1510835423605022,Increases Churn
+numerical__AverageMonthlySpending,0.12949432966716318,0.12949432966716318,Increases Churn
+categorical__DeviceProtection_Yes,0.0992925269879867,0.0992925269879867,Increases Churn
+categorical__OnlineBackup_No,0.08873333351022195,0.08873333351022195,Increases Churn
+numerical__SeniorCitizen,0.0794342395234393,0.0794342395234393,Increases Churn
+categorical__PaperlessBilling_Yes,0.05023408655839,0.05023408655839,Increases Churn
+categorical__Dependents_No,0.021590366577822144,0.021590366577822144,Increases Churn
+categorical__OnlineBackup_Yes,0.0010778063483726857,0.0010778063483726857,Increases Churn
